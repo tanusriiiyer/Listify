@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Listify</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Listify</h1>
+        <p style="text-align:center; color:#888;">Simple. Clean. Done.</p>
+
+        <form method="POST" class="task-form">
+            <input type="text" name="task" placeholder="Enter a task">
+            <button type="submit">Add</button>
+        </form>
+
+        <div class="filters">
+            <a href="/">All</a>
+            <a href="/?filter=completed">Completed</a>
+            <a href="/?filter=pending">Pending</a>
+        </div>
+
+        <ul class="task-list">
+            {% for task in tasks %}
+                <li>
+                    <span class="task-text">
+                        {% if task['completed'] %}
+                            <s>{{ task['content'] }}</s>
+                        {% else %}
+                            {{ task['content'] }}
+                        {% endif %}
+                    </span>
+
+                    <span class="actions">
+                        {% if not task['completed'] %}
+                            <a href="/complete/{{ task['id'] }}">Complete</a>
+                        {% endif %}
+                        <a href="/edit/{{ task['id'] }}">Edit</a>
+                        <a href="/delete/{{ task['id'] }}">Delete</a>
+                    </span>
+                </li>
+            {% endfor %}
+        </ul>
+    </div>
+
+</body>
+</html>

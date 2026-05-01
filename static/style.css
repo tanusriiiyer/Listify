@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    font-family: "Comic Sans MS";
+    background-color: #eaf1ff; 
+}
+
+.container {
+    width: 400px;
+    margin: 80px auto;
+    background: #ffdfdf;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+h1 {
+    text-align: center;
+    color: #3a0000;
+}
+
+.task-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #1a31b3;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #080050;
+}
+
+.filters {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.filters a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #fffeff;
+    background-color: #36001b;
+    font-weight: bold;
+    padding: 3px;
+    font-family: "Times New Roman";
+}
+
+.filters a:hover {
+    text-decoration: underline;
+}
+
+
+.task-list {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.task-text {
+    text-align: left;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+
+.actions {
+    font-size: 12px;
+}
+
+.actions a {
+    margin-left: 10px;
+    text-decoration: none;
+    color: #888;
+}
+
+.actions a:hover {
+    color: #440000;
+}
